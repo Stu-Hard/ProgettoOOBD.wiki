@@ -1,1 +1,25 @@
-Welcome to the ProgettoOOBD wiki!
+* [Login](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Login)
+
+***
+
+* [Creare una Tratta](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Creare-Una-Tratta)
+* [Eliminare una tratta](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Eliminare-una-Tratta)
+* [Acquistare un Biglietto](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Acquistare-biglietti)
+
+***
+
+* [CheckIn](https://github.com/Stu-Hard/ProgettoOOBD/wiki/CheckIn)
+* Apertura e chiusura di un Gate
+* Imbarco
+* Terminazione dell'imbarco
+
+***
+
+* Creare una Compagnia
+* Assunzione e licenziamento di Dipendenti
+
+***
+
+* Tabellone
+* Statistiche
+* Bagagli
