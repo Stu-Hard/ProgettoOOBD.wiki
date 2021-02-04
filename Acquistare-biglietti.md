@@ -2,7 +2,7 @@
   * Ticket-Agent
   * Amministratore di Compagnia
   * Amministratore Globale
-* gli amministratori di compagnia e i responsabili dei voli possono acquistare biglietti solo per tratte gestite dalla propria compagnia, mentre gli amministratori globali possono acquistare biglietti per qualunque tratta (a patto che i biglietti siano disponibili per l'acquisto).
+* gli amministratori di compagnia e i Ticket-Agent possono acquistare biglietti solo per tratte gestite dalla propria compagnia, mentre gli amministratori globali possono acquistare biglietti per qualunque tratta (a patto che i biglietti siano disponibili per l'acquisto).
 
 * ### Non è possibile acquistare biglietti quando:
   * #### Il dipendente non svolge uno dei ruoli elencati sopra
@@ -11,7 +11,7 @@
   * #### Il dipendente fa parte di una compagnia diversa rispetto alla tratta
 
 ***
-* #### Per per acquistare un biglietto recarsi nella sezione tratte tramite la barra laterale e premere sulla tratta interessata.
+* #### Per acquistare un biglietto recarsi nella sezione tratte tramite la barra laterale e premere sulla tratta interessata.
 <p align=center>
 <img src="https://github.com/MatteoRichardGaudino/imgrepo/blob/main/tratte/tratte3.png" width="1000"/>
 </p>
