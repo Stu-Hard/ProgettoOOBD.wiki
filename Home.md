@@ -1,3 +1,7 @@
+* [Download e Setup](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Download-e-Setup)
+
+***
+
 * [Login](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Login)
 
 ***
