@@ -12,7 +12,7 @@
 
 ***
 
-* #### Per effettuare il CheckIn recarsi nella sezione CheckIn tramite la barra laterale e inserire il codice del bliglietto da ricercare. Se la ricerca termina correttamente appare la carta di imbarco del passeggero. Il dipendente qua è tenuto a verificare se i dati del cliente corrispondono a quelli sulla carta di imbarco.
+* #### Per effettuare il CheckIn recarsi nella sezione CheckIn tramite la barra laterale e inserire il codice del bliglietto da ricercare. Se la ricerca termina correttamente appare la carta di imbarco del passeggero. Il dipendente è tenuto a verificare se i dati del cliente corrispondono a quelli sulla carta di imbarco.
 
 <p align=center>
 <img src="https://github.com/MatteoRichardGaudino/imgrepo/blob/main/checkin/checkin1.png" width="1000"/>
