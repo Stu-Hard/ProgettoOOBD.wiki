@@ -9,9 +9,8 @@
 ***
 
 * [CheckIn](https://github.com/Stu-Hard/ProgettoOOBD/wiki/CheckIn)
-* Apertura e chiusura di un Gate
+* [Apertura e chiusura di un Gate](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Apertura-e-chiusura-di-un-Gate)
 * Imbarco
-* Terminazione dell'imbarco
 
 ***
 
