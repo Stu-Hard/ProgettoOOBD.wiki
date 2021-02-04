@@ -19,6 +19,4 @@
 
 ***
 
-* Tabellone
-* Statistiche
 * Bagagli
