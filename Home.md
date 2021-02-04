@@ -15,7 +15,7 @@
 ***
 
 * [Creare una Compagnia](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Creare-una-Compagnia)
-* Assunzione e licenziamento di Dipendenti
+* [Assunzione e licenziamento di Dipendenti](https://github.com/Stu-Hard/ProgettoOOBD/wiki/Assunzione-e-licenziamento-di-Dipendenti)
 
 ***
 
