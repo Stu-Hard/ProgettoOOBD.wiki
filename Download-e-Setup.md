@@ -1,5 +1,5 @@
-## Tramite Relase
-1. Recarsi nella sezione `relase` e scaricare l'ultima versione.
+## Tramite Release
+1. Recarsi nella sezione `release` e scaricare l'ultima versione.
 2. Eseguire lo script `Creazione_Tabelle.sql` sul proprio DBMS **POSTGRESQL**
 3. Aprire il file `config.ini` e impostare i vari parametri. Un esempio di corretta compilazione del file è
 
